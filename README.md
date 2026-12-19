@@ -4,16 +4,23 @@ An editorial scrollytelling website for **Surya Cafe**, an Indian tea and coffee
 
 Inspired by the warm, minimal, scroll-choreographed showcase aesthetic of `brocksbushes.moonshiners.co.uk`.
 
-![Surya Cafe — Signature Indian Tea & Coffee Trio](assets/hero-trio.jpg)
+![Surya Cafe — Hero Section Screenshot](screenshots/hero.png)
 
 ---
 
-## Signature Brews
+## Live Site Screenshots
 
-| Kulhad Masala Chai | Madras Filter Coffee | Kashmiri Saffron Kahwa |
-| :---: | :---: | :---: |
-| ![Kulhad Masala Chai](assets/masala-chai.jpg) | ![Madras Filter Coffee](assets/filter-coffee.jpg) | ![Kashmiri Saffron Kahwa](assets/saffron-kahwa.jpg) |
-| Assam CTC simmered with crushed cardamom, ginger, cinnamon & whole milk · **₹90** | 80:20 Chikmagalur Arabica & chicory pulled frothy in brass davara · **₹80** | Darjeeling green tea with Pampore saffron, rose petals & toasted almonds · **₹140** |
+### Kulhad Masala Chai
+![Surya Cafe — Masala Chai Section](screenshots/chai.png)
+
+### Madras Filter Coffee
+![Surya Cafe — Filter Coffee Section](screenshots/coffee.png)
+
+### Kashmiri Saffron Kahwa
+![Surya Cafe — Saffron Kahwa Section](screenshots/kahwa.png)
+
+### Animated Kulhad Preloader
+![Surya Cafe — Animated Preloader](screenshots/preloader.png)
 
 ---
 
@@ -36,11 +43,18 @@ surya-cafe/
 ├── index.html
 ├── styles.css
 ├── app.js
-└── assets/
-    ├── hero-trio.jpg
-    ├── masala-chai.jpg
-    ├── filter-coffee.jpg
-    └── saffron-kahwa.jpg
+├── README.md
+├── assets/
+│   ├── hero-trio.jpg
+│   ├── masala-chai.jpg
+│   ├── filter-coffee.jpg
+│   └── saffron-kahwa.jpg
+└── screenshots/
+    ├── hero.png
+    ├── chai.png
+    ├── coffee.png
+    ├── kahwa.png
+    └── preloader.png
 ```
 
 ---
