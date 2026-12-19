@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estate to Cup · Surya Cafe</title>
+  <meta
+    name="description"
+    content="Surya Cafe — Handcrafted Indian Masala Chai, Madras Filter Coffee, and Kashmiri Saffron Kahwa. Estate-grown, slow-brewed, served warm."
+  />
+  <meta property="og:title" content="Estate to Cup · Surya Cafe" />
+  <meta
+    property="og:description"
+    content="Three signature Indian brews crafted from single-origin hills. Masala Chai, Madras Filter Coffee &amp; Saffron Kahwa."
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232b1d14'/%3E%3Ccircle cx='32' cy='28' r='10' fill='%23e8873a'/%3E%3Cpath d='M18 42h28M22 48h20' stroke='%23fbf3ee' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Liquid-Fill Vessel Preloader -->
+  <div id="preloader" role="status" aria-label="Loading Surya Cafe">
+    <svg class="preloader-vessel" viewBox="0 0 120 156" aria-hidden="true">
+      <defs>
+        <clipPath id="kulhad-clip">
+          <path d="M22 44 L98 44 L86 134 Q84 142 74 142 L46 142 Q36 142 34 134 Z" />
+        </clipPath>
+      </defs>
+      <!-- Rising subtle steam lines -->
+      <g class="preloader-steam" fill="none" stroke="#2b1d14" stroke-width="1.3" stroke-linecap="round">
+        <path d="M44 32 C38 22, 50 18, 44 8" />
+        <path d="M60 30 C54 18, 66 14, 60 4" />
+        <path d="M76 32 C70 22, 82 18, 76 8" />
+      </g>
+      <!-- Wavy chai fill -->
+      <g clip-path="url(#kulhad-clip)">
+        <g id="preloader-liquid" style="transform: translateY(108px);">
+          <path
+            class="preloader-wave"
+            d="M0 10 Q20 2 40 10 T80 10 T120 10 T160 10 T200 10 T240 10 V140 H0 Z"
+            fill="#C8431E"
+            fill-opacity="0.88"
+          />
+          <path
+            class="preloader-wave preloader-wave-slow"
+            d="M0 14 Q25 6 50 14 T100 14 T150 14 T200 14 T250 14 V140 H0 Z"
+            fill="#9e3112"
+            fill-opacity="0.35"
+          />
+        </g>
+      </g>
+      <!-- Kulhad rim & outline -->
+      <ellipse cx="60" cy="44" rx="39" ry="7" fill="none" stroke="#2b1d14" stroke-width="1.6" />
+      <path
+        d="M21 44 L34 134 Q36 142 46 142 L74 142 Q84 142 86 134 L99 44"
+        fill="none"
+        stroke="#2b1d14"
+        stroke-width="1.6"
+        stroke-linejoin="round"
+      />
+      <!-- Minimal sun emblem on vessel -->
+      <circle cx="60" cy="96" r="10" fill="none" stroke="#fbf3ee" stroke-opacity="0.7" stroke-width="1.2" />
+      <path d="M46 106 Q60 112 74 106" fill="none" stroke="#fbf3ee" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round" />
+    </svg>
+    <p class="eyebrow preloader-eyebrow">Surya Cafe · Est. 2026</p>
+    <p class="display preloader-title">Estate to Cup</p>
+    <p id="preloader-percent" class="preloader-percent">0%</p>
+  </div>
+
+  <!-- Minimal Floating Navigation -->
+  <header class="top-nav">
+    <a href="#top" class="brand-mark" data-cursor="hover" aria-label="Surya Cafe home">
+      <svg class="brand-sun" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <circle cx="14" cy="14" r="6" fill="currentColor" class="brand-sun-core" />
+        <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="14" y1="2.5" x2="14" y2="5.2" />
+          <line x1="14" y1="22.8" x2="14" y2="25.5" />
+          <line x1="2.5" y1="14" x2="5.2" y2="14" />
+          <line x1="22.8" y1="14" x2="25.5" y2="14" />
+          <line x1="5.9" y1="5.9" x2="7.8" y2="7.8" />
+          <line x1="20.2" y1="20.2" x2="22.1" y2="22.1" />
+          <line x1="22.1" y1="5.9" x2="20.2" y2="7.8" />
+          <line x1="7.8" y1="20.2" x2="5.9" y2="22.1" />
+        </g>
+      </svg>
+      <span class="brand-name">Surya Cafe</span>
+    </a>
+
+    <nav class="nav-actions" aria-label="Primary actions">
+      <a href="#finale" class="nav-link" data-cursor="hover">Visit</a>
+      <button type="button" class="nav-menu-btn" data-open-menu data-cursor="hover">
+        <span>Menu</span>
+        <span id="nav-cart-badge" class="cart-badge" hidden>0</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Fixed Scroll-Choreographed Visual Stage -->
+  <div id="stage" aria-hidden="true">
+    <div id="stage-tint"></div>
+    <canvas id="spice-canvas"></canvas>
+
+    <!-- Studio Visual Layers -->
+    <div class="stage-visual-wrap" id="visual-trio">
+      <img src="assets/hero-trio.jpg" alt="" class="stage-img stage-img-trio" decoding="async" />
+    </div>
+    <div class="stage-visual-wrap" id="visual-chai">
+      <img src="assets/masala-chai.jpg" alt="" class="stage-img stage-img-single" decoding="async" />
+    </div>
+    <div class="stage-visual-wrap" id="visual-coffee">
+      <img src="assets/filter-coffee.jpg" alt="" class="stage-img stage-img-single" decoding="async" />
+    </div>
+    <div class="stage-visual-wrap" id="visual-kahwa">
+      <img src="assets/saffron-kahwa.jpg" alt="" class="stage-img stage-img-single" decoding="async" />
+    </div>
+  </div>
+
+  <!-- Subtle Scroll Progress Rail -->
+  <div class="scroll-rail" aria-hidden="true">
+    <div id="scroll-rail-fill"></div>
+  </div>
+
+  <!-- Main Scrollytelling Document -->
+  <main id="top" class="story-shell">
+    <!-- SECTION 1: HERO -->
+    <section class="story-section section-hero" data-stage="hero" data-tint="#f6e4d8">
+      <div class="sticky-frame">
+        <div class="copy-column hero-copy" id="intro-title">
+          <div class="collab-row">
+            <span class="collab-tag">Surya Cafe</span>
+            <span class="collab-x" aria-hidden="true">×</span>
+            <span class="collab-origin">Nilgiri &amp; Chikmagalur Estates</span>
+          </div>
+
+          <h1 class="display hero-headline" data-letters aria-label="Estate to Cup">
+            <span class="line-nowrap" aria-hidden="true">
+              <span data-letter>E</span><span data-letter>s</span><span data-letter>t</span><span data-letter>a</span><span data-letter>t</span><span data-letter>e</span>
+            </span>
+            <br />
+            <span class="line-nowrap" aria-hidden="true">
+              <span data-letter>t</span><span data-letter>o</span>
+            </span>
+            <span class="line-nowrap" aria-hidden="true">
+              <span data-letter>C</span><span data-letter>u</span><span data-letter>p</span>
+            </span>
+          </h1>
+
+          <p class="hero-tagline">
+            Three signature Indian brews from single-origin estates, poured hot from morning till dusk.
+          </p>
+
+          <div class="cta-row">
+            <button type="button" class="btn-primary" data-open-menu data-cursor="hover">
+              <span>Explore menu</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <a href="#chai" class="btn-text" data-cursor="hover">Discover the brews</a>
+          </div>
+        </div>
+
+        <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+          <span class="scroll-cue-label">Scroll</span>
+          <span class="scroll-cue-track">
+            <span class="scroll-cue-bar"></span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Passing editorial origin beat -->
+      <div class="passing-beat" data-reveal-block>
+        <div class="copy-column">
+          <div class="frosted-wrap">
+            <div class="frosted-bg" aria-hidden="true"></div>
+            <div class="frosted-content max-w-md">
+              <p class="display passing-quote">
+                Assam leaves rolled at dawn, Chikmagalur beans dark-roasted by hand, saffron plucked from Pampore fields.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: MASALA CHAI -->
+    <section id="chai" class="story-section section-product" data-stage="chai" data-tint="#f5dfd6" style="--accent: #C8431E;">
+      <div class="sticky-frame">
+        <div class="copy-column product-copy" data-reveal-block>
+          <div class="frosted-wrap">
+            <div class="frosted-bg" aria-hidden="true"></div>
+            <div class="frosted-content">
+              <p class="eyebrow accent-text reveal-item">Slow-simmered daily</p>
+              <h2 class="display product-headline" data-letters aria-label="Masala Chai">
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>M</span><span data-letter>a</span><span data-letter>s</span><span data-letter>a</span><span data-letter>l</span><span data-letter>a</span>
+                </span>
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>C</span><span data-letter>h</span><span data-letter>a</span><span data-letter>i</span>
+                </span>
+              </h2>
+              <p class="product-spec reveal-item">Assam CTC · Clay Kulhad · ₹90</p>
+              <p class="product-desc reveal-item">
+                Full-bodied second-flush Assam simmered slowly with fresh crushed ginger, green cardamom pods, Ceylon cinnamon and whole milk — poured piping hot into hand-thrown earthen kulhads.
+              </p>
+              <ul class="note-pills reveal-item">
+                <li>Green Cardamom</li>
+                <li>Ceylon Cinnamon</li>
+                <li>Fresh Ginger</li>
+                <li>Star Anise</li>
+              </ul>
+              <div class="product-cta reveal-item">
+                <button
+                  type="button"
+                  class="btn-accent"
+                  data-quick-add="masala-chai"
+                  data-cursor="hover"
+                >
+                  <span>Add to bag · ₹90</span>
+                  <span class="btn-plus" aria-hidden="true">+</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: THE SPICE BILL (Right-aligned callout, homage to Botanical Bill) -->
+    <section class="story-section section-spices" data-stage="spices" data-tint="#f4ddd2" style="--accent: #C8431E;">
+      <div class="sticky-frame">
+        <div class="copy-column-right" data-reveal-block>
+          <div class="frosted-wrap">
+            <div class="frosted-bg" aria-hidden="true"></div>
+            <div class="frosted-content text-right">
+              <p class="eyebrow accent-text reveal-item">The spice bill</p>
+              <p class="spice-bill-lead reveal-item">
+                Hand-pounded in brass mortars every morning before the doors open.
+              </p>
+              <p class="spice-bill-desc reveal-item">
+                Alongside the Assam tea: cracked green cardamom, Malabar black pepper, warm cloves, Ceylon bark, tulsi leaf and grated organic ginger root.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MADRAS FILTER COFFEE -->
+    <section id="coffee" class="story-section section-product" data-stage="coffee" data-tint="#efe2d4" style="--accent: #8C4A1C;">
+      <div class="sticky-frame">
+        <div class="copy-column product-copy" data-reveal-block>
+          <div class="frosted-wrap">
+            <div class="frosted-bg" aria-hidden="true"></div>
+            <div class="frosted-content">
+              <p class="eyebrow accent-text reveal-item">South Indian heritage</p>
+              <h2 class="display product-headline" data-letters aria-label="Filter Coffee">
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>F</span><span data-letter>i</span><span data-letter>l</span><span data-letter>t</span><span data-letter>e</span><span data-letter>r</span>
+                </span>
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>C</span><span data-letter>o</span><span data-letter>f</span><span data-letter>f</span><span data-letter>e</span><span data-letter>e</span>
+                </span>
+              </h2>
+              <p class="product-spec reveal-item">80:20 Arabica &amp; Chicory · Brass Davara · ₹80</p>
+              <p class="product-desc reveal-item">
+                Shade-grown Chikmagalur peaberry roasted dark and slow-dripped overnight through traditional brass tumblers. Pulled yard-high to crown every cup with silky golden foam.
+              </p>
+              <ul class="note-pills reveal-item">
+                <li>Dark Cocoa</li>
+                <li>Roasted Chicory</li>
+                <li>Velvet Crema</li>
+                <li>Cane Jaggery</li>
+              </ul>
+              <div class="product-cta reveal-item">
+                <button
+                  type="button"
+                  class="btn-accent"
+                  data-quick-add="filter-coffee"
+                  data-cursor="hover"
+                >
+                  <span>Add to bag · ₹80</span>
+                  <span class="btn-plus" aria-hidden="true">+</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: KASHMIRI SAFFRON KAHWA -->
+    <section id="kahwa" class="story-section section-product" data-stage="kahwa" data-tint="#f5e1e0" style="--accent: #B81D52;">
+      <div class="sticky-frame">
+        <div class="copy-column product-copy" data-reveal-block>
+          <div class="frosted-wrap">
+            <div class="frosted-bg" aria-hidden="true"></div>
+            <div class="frosted-content">
+              <p class="reveal-item badge-row">
+                <span class="solid-badge">Available now</span>
+              </p>
+              <p class="eyebrow accent-text reveal-item">House special</p>
+              <h2 class="display product-headline" data-letters aria-label="Saffron Kahwa">
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>S</span><span data-letter>a</span><span data-letter>f</span><span data-letter>f</span><span data-letter>r</span><span data-letter>o</span><span data-letter>n</span>
+                </span>
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>K</span><span data-letter>a</span><span data-letter>h</span><span data-letter>w</span><span data-letter>a</span>
+                </span>
+              </h2>
+              <p class="product-spec reveal-item">Darjeeling Green · Pampore Saffron · ₹140</p>
+              <p class="product-desc reveal-item">
+                Luminous golden green tea steeped with crimson saffron threads, dried rose petals, crushed green cardamom and toasted Kashmiri almond slivers. Delicate, floral and deeply calming.
+              </p>
+              <ul class="note-pills reveal-item">
+                <li>Crimson Saffron</li>
+                <li>Dried Rose</li>
+                <li>Toasted Almond</li>
+                <li>Sweet Cardamom</li>
+              </ul>
+              <div class="product-cta reveal-item">
+                <button
+                  type="button"
+                  class="btn-accent"
+                  data-quick-add="saffron-kahwa"
+                  data-cursor="hover"
+                >
+                  <span>Add to bag · ₹140</span>
+                  <span class="btn-plus" aria-hidden="true">+</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FINALE -->
+    <section id="finale" class="story-section section-finale" data-stage="finale" data-tint="#f6e4d8">
+      <div class="sticky-frame finale-frame">
+        <div class="finale-copy" data-reveal-block>
+          <div class="frosted-wrap">
+            <div class="frosted-bg" aria-hidden="true"></div>
+            <div class="frosted-content flex-center">
+              <h2 class="display finale-headline" data-letters aria-label="One craft. Three cups.">
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>O</span><span data-letter>n</span><span data-letter>e</span>
+                </span>
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>c</span><span data-letter>r</span><span data-letter>a</span><span data-letter>f</span><span data-letter>t</span><span data-letter>.</span>
+                </span>
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>T</span><span data-letter>h</span><span data-letter>r</span><span data-letter>e</span><span data-letter>e</span>
+                </span>
+                <span class="line-nowrap" aria-hidden="true">
+                  <span data-letter>c</span><span data-letter>u</span><span data-letter>p</span><span data-letter>s</span><span data-letter>.</span>
+                </span>
+              </h2>
+              <p class="finale-desc reveal-item">
+                All three signature pours are brewed fresh every day at Surya Cafe — from 6:30 AM till 10:30 PM. Come for the aroma, stay for the warmth.
+              </p>
+              <div class="cta-row center-cta reveal-item">
+                <button type="button" class="btn-primary" data-open-menu data-cursor="hover">
+                  <span>Order from menu</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="btn-text" data-open-visit data-cursor="hover">
+                  Hours &amp; location
+                </button>
+              </div>
+              <footer class="finale-footer reveal-item">
+                <p>Surya Cafe · 42 Temple Courtyard Lane, T. Nagar, Chennai · +91 98400 00000</p>
+                <p class="footer-sub">Single-origin teas &amp; estate filter coffee roasted in small batches.</p>
+              </footer>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Slide-out Menu & Order Bag Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="menu-drawer" class="menu-drawer" aria-label="Surya Cafe Menu and Order Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow drawer-eyebrow">Surya Cafe</p>
+        <h2 class="display drawer-title">The Menu</h2>
+      </div>
+      <button type="button" class="drawer-close" data-close-menu data-cursor="hover" aria-label="Close menu">
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+
+    <!-- Category Filter Tabs -->
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button type="button" class="menu-tab active" data-category="all" data-cursor="hover">All</button>
+      <button type="button" class="menu-tab" data-category="chai" data-cursor="hover">Chai</button>
+      <button type="button" class="menu-tab" data-category="coffee" data-cursor="hover">Coffee</button>
+      <button type="button" class="menu-tab" data-category="bites" data-cursor="hover">Bites</button>
+    </div>
+
+    <!-- Menu Items Container -->
+    <div id="menu-list" class="menu-list"></div>
+
+    <!-- Bag Summary Footer -->
+    <div class="drawer-footer">
+      <div class="order-mode-toggle" role="group" aria-label="Order type">
+        <button type="button" class="mode-btn active" data-mode="Dine-in" data-cursor="hover">Dine-in</button>
+        <button type="button" class="mode-btn" data-mode="Takeaway" data-cursor="hover">Takeaway</button>
+      </div>
+
+      <div class="bag-summary">
+        <div class="summary-line">
+          <span>Subtotal (<span id="bag-count">0</span> items)</span>
+          <span id="bag-subtotal">₹0</span>
+        </div>
+        <div class="summary-line summary-muted">
+          <span>GST (5%)</span>
+          <span id="bag-gst">₹0</span>
+        </div>
+        <div class="summary-line summary-total">
+          <span>Total</span>
+          <span id="bag-total">₹0</span>
+        </div>
+      </div>
+
+      <button type="button" id="place-order-btn" class="btn-primary btn-full" disabled data-cursor="hover">
+        <span>Place order</span>
+        <span class="btn-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+
+    <!-- Order Confirmation Overlay -->
+    <div id="order-success" class="order-success" hidden>
+      <div class="success-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="21" stroke="#C8431E" stroke-width="1.8" />
+          <path d="M15 24.5 L21 30.5 L33 18.5" stroke="#C8431E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <p class="eyebrow accent-text" style="--accent: #C8431E;">Order confirmed</p>
+      <h3 class="display success-title">Brewing fresh for you</h3>
+      <p class="success-token">Token <strong id="order-token">#SC-108</strong></p>
+      <p id="order-detail" class="success-detail"></p>
+      <button type="button" class="btn-primary" id="new-order-btn" data-cursor="hover">
+        <span>Back to cafe</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Visit / Hours Modal -->
+  <div id="visit-modal" class="visit-modal" role="dialog" aria-modal="true" aria-labelledby="visit-title" hidden>
+    <div class="visit-card">
+      <button type="button" class="drawer-close visit-close" data-close-visit data-cursor="hover" aria-label="Close hours dialog">
+        <span aria-hidden="true">×</span>
+      </button>
+      <p class="eyebrow accent-text" style="--accent: #8C4A1C;">Visit us</p>
+      <h2 id="visit-title" class="display visit-title">Surya Cafe</h2>
+      <p class="visit-address">
+        42 Temple Courtyard Lane,<br />
+        T. Nagar, Chennai, Tamil Nadu 600017
+      </p>
+      <div class="visit-hours">
+        <div class="hours-row"><span>Monday – Friday</span><span>6:30 AM – 10:00 PM</span></div>
+        <div class="hours-row"><span>Saturday – Sunday</span><span>6:00 AM – 11:00 PM</span></div>
+        <div class="hours-row"><span>Morning Filter Pour</span><span>Fresh batch every 30 min</span></div>
+      </div>
+      <p class="visit-phone">Phone: +91 98400 00000 · hello@suryacafe.in</p>
+      <button type="button" class="btn-primary btn-full" data-close-visit data-open-menu data-cursor="hover">
+        <span>Order ahead</span>
+        <span class="btn-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
